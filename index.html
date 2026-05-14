@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete HTML Form Demonstration</title>
+</head>
+
+<body>
+
+    <h1>HTML Form Elements Mastery</h1>
+    <p>This page demonstrates every HTML form input type and element using ONLY semantic HTML. No CSS or JavaScript is
+        used.</p>
+
+    <form action="#" method="post">
+
+        <!-- SECTION 1: Text-Based Inputs -->
+        <fieldset>
+            <legend>
+                <h2>Basic Information</h2>
+            </legend>
+
+            <label for="full-name">Full Name (Autofocus & Required):</label><br>
+            <input type="text" id="full-name" name="full-name" placeholder="John Doe" autofocus required><br><br>
+
+            <label for="password">Password (Required):</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter secure password" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@mail.com"><br><br>
+
+            <label for="search">Search Site:</label><br>
+            <input type="search" id="search" name="search" placeholder="Search keywords..."><br><br>
+
+            <label for="readonly-id">User ID (Read-only):</label><br>
+            <input type="text" id="readonly-id" name="user-id" value="ID-12345" readonly><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- SECTION 2: Numeric and Interactive Inputs -->
+        <fieldset>
+            <legend>
+                <h2>Numeric & Interactive</h2>
+            </legend>
+
+            <label for="age">Age (Number):</label><br>
+            <input type="number" id="age" name="age" min="1" max="120" placeholder="25"><br><br>
+
+            <label for="phone">Phone Number (Tel):</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="123-456-7890"><br><br>
+
+            <label for="website">Personal Website (URL):</label><br>
+            <input type="url" id="website" name="website" placeholder="https://example.com"><br><br>
+
+            <label for="favorite-color">Pick a Color:</label><br>
+            <input type="color" id="favorite-color" name="favorite-color" value="#ff0000"><br><br>
+
+            <label for="satisfaction">Satisfaction Level (Range):</label><br>
+            0 <input type="range" id="satisfaction" name="satisfaction" min="0" max="10"> 10<br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- SECTION 3: Date and Time Inputs -->
+        <fieldset>
+            <legend>
+                <h2>Scheduling & Dates</h2>
+            </legend>
+
+            <label for="birth-date">Birth Date:</label><br>
+            <input type="date" id="birth-date" name="birth-date"><br><br>
+
+            <label for="appointment-time">Preferred Time:</label><br>
+            <input type="time" id="appointment-time" name="appointment-time"><br><br>
+
+            <label for="meeting-datetime">Meeting (Date and Time):</label><br>
+            <input type="datetime-local" id="meeting-datetime" name="meeting-datetime"><br><br>
+
+            <label for="graduation-month">Graduation Month:</label><br>
+            <input type="month" id="graduation-month" name="graduation-month"><br><br>
+
+            <label for="work-week">Work Week:</label><br>
+            <input type="week" id="work-week" name="work-week"><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- SECTION 4: Selections and Options -->
+        <fieldset>
+            <legend>
+                <h2>Preferences & Selections</h2>
+            </legend>
+
+            <!-- Radio Buttons -->
+            <p>Gender:</p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label><br><br>
+
+            <!-- Checkboxes -->
+            <p>Interests (One checked by default):</p>
+            <input type="checkbox" id="coding" name="interests" value="coding" checked>
+            <label for="coding">Coding</label><br>
+            <input type="checkbox" id="music" name="interests" value="music">
+            <label for="music">Music</label><br>
+            <input type="checkbox" id="sports" name="interests" value="sports">
+            <label for="sports">Sports</label><br><br>
+
+            <!-- Dropdown Select -->
+            <label for="country">Select Country (One selected by default):</label><br>
+            <select id="country" name="country">
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="india" selected>India</option>
+                <option value="canada">Canada</option>
+            </select><br><br>
+
+            <!-- Datalist -->
+            <label for="browser">Choose a Browser (Datalist):</label><br>
+            <input list="browsers" id="browser" name="browser" placeholder="Type browser name...">
+            <datalist id="browsers">
+                <option value="Chrome">
+                <option value="Firefox">
+                <option value="Safari">
+                <option value="Edge">
+                <option value="Opera">
+            </datalist><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- SECTION 5: File Upload and Long Text -->
+        <fieldset>
+            <legend>
+                <h2>Advanced Fields</h2>
+            </legend>
+
+            <label for="resume">Upload Resume (File):</label><br>
+            <input type="file" id="resume" name="resume"><br><br>
+
+            <label for="bio">Short Biography (Textarea):</label><br>
+            <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Tell us about yourself..."></textarea><br><br>
+
+            <label for="disabled-field">Account Status (Disabled):</label><br>
+            <input type="text" id="disabled-field" name="status" value="Premium (Disabled)" disabled><br><br>
+
+            <!-- Hidden Input -->
+            <input type="hidden" name="user_token" value="abc123xyz789">
+            <p><em>(Note: A hidden input is present in this section but not visible.)</em></p>
+        </fieldset>
+
+        <br>
+
+        <!-- SECTION 6: Buttons -->
+        <fieldset>
+            <legend>
+                <h2>Form Actions</h2>
+            </legend>
+
+            <!-- Submit Button -->
+            <input type="submit" value="Submit Form">
+
+            <!-- Reset Button -->
+            <input type="reset" value="Reset Form">
+
+            <!-- Generic Button -->
+            <button type="button">Generic Button</button>
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>
